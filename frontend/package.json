@@ -1,0 +1,16 @@
+{
+  "name": "enterprise-docai-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ng serve --port 4200",
+    "build": "ng build"
+  },
+  "dependencies": {
+    "@angular/common": "^18.2.0",
+    "@angular/core": "^18.2.0",
+    "@angular/forms": "^18.2.0",
+    "@angular/platform-browser": "^18.2.0",
+    "rxjs": "^7.8.1",
+    "zone.js": "^0.14.10"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "namespace": "docai-servicebus",
+  "queues": [
+    {
+      "name": "document-ingestion-queue",
+      "maxDeliveryCount": 5,
+      "lockDuration": "PT1M",
+      "requiresDuplicateDetection": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bfTa78f9olg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ahmed\\Downloads\\EnterpriseDocAI-DotNet8-SemanticKernel\\EnterpriseDocAI\\src\\Gateway\\Gateway.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ahmed\\.nuget\\packages\\system.io.hashing\\8.0.0\\system.io.hashing.8.0.0.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\yarp.reverseproxy\\2.2.0\\yarp.reverseproxy.2.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

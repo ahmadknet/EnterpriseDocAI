@@ -1,0 +1,11 @@
+replicaCount: 1
+
+images:
+  gateway: enterprisedocai/gateway:latest
+  documentService: enterprisedocai/documentservice:latest
+  ingestionWorker: enterprisedocai/ingestionworker:latest
+  ragService: enterprisedocai/ragservice:latest
+
+ai:
+  chatModel: "gpt-4o-mini"
+  embeddingModel: "text-embedding-3-small"

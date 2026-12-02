@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}-ragservice
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: ragservice
+  template:
+    metadata:
+      labels:
+        app: ragservice
+    spec:
+      containers:
+        - name: ragservice
+          image: {{ .Values.images.ragService }}
+          ports:
+            - containerPort: 8080
+          env:
+            - name: AI__ChatModel
+              value: {{ .Values.ai.chatModel | quote }}
+            - name: AI__EmbeddingModel
+              value: {{ .Values.ai.embeddingModel | quote }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Release.Name }}-ragservice
+spec:
+  selector:
+    app: ragservice
+  ports:
+    - port: 8080
+      targetPort: 8080
